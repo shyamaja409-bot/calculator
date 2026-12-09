@@ -1,5 +1,6 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date: 08-12-2026
+## Reg NO: 26004326
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
